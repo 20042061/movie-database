@@ -1,0 +1,52 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="MovieDatabase.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Database</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="Styles/site.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body>
+<form runat="server" style="margin:0;padding:0;">
+<div class="wrapper">
+    <!-- SIDEBAR -->
+    <nav class="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-icon">&#127916;</div>
+            <div class="brand-name">Movie<span>DB</span></div>
+        </div>
+        <div class="sidebar-nav">
+            <div class="nav-section-label">Navigation</div>
+            <a href="Default.aspx" class="nav-item <%= GetActiveClass("Default") %>">
+                <span class="nav-icon">&#127968;</span> Dashboard
+            </a>
+            <a href="Users.aspx" class="nav-item <%= GetActiveClass("Users") %>">
+                <span class="nav-icon">&#128101;</span> Users
+            </a>
+            <a href="Theaters.aspx" class="nav-item <%= GetActiveClass("Theaters") %>">
+                <span class="nav-icon">&#127963;</span> Theaters
+            </a>
+            <a href="Movies.aspx" class="nav-item <%= GetActiveClass("Movies") %>">
+                <span class="nav-icon">&#127909;</span> Movies
+            </a>
+            <a href="Showtimes.aspx" class="nav-item <%= GetActiveClass("Showtimes") %>">
+                <span class="nav-icon">&#128336;</span> Showtimes
+            </a>
+            <a href="Tickets.aspx" class="nav-item <%= GetActiveClass("Tickets") %>">
+                <span class="nav-icon">&#127915;</span> Tickets
+            </a>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+    </div>
+</div>
+</form>
+</body>
+</html>

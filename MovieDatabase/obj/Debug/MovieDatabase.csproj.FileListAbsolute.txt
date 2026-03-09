@@ -1,0 +1,7 @@
+c:\movie database\MovieDatabase\obj\Debug\MovieDatabase.csproj.AssemblyReference.cache
+c:\movie database\MovieDatabase\obj\Debug\MovieDatabase.csproj.CoreCompileInputs.cache
+c:\movie database\MovieDatabase\bin\MovieDatabase.dll.config
+c:\movie database\MovieDatabase\bin\MovieDatabase.dll
+c:\movie database\MovieDatabase\bin\MovieDatabase.pdb
+c:\movie database\MovieDatabase\obj\Debug\MovieDatabase.dll
+c:\movie database\MovieDatabase\obj\Debug\MovieDatabase.pdb
